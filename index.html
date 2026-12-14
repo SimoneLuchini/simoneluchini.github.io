@@ -123,10 +123,27 @@
             color: #222;
             font-family: 'Inter', Arial, sans-serif;
             line-height: 1.7;
-            margin-bottom: 0.5rem;
             text-align: left;
             margin-top: 0;
+            margin-bottom: 0;
+            flex: 1 1 auto;
+            min-width: 0;
+        }
+        .profile-contact-row {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 2rem;
+            width: 100%;
             margin-bottom: 1.1rem;
+        }
+        .profile-institute-logo {
+            flex: 0 0 auto;
+            display: block;
+            width: 240px;
+            max-width: 36vw;
+            height: auto;
+            margin-top: 0.2rem;
         }
         .profile-socials a {
             color: #4a7cff;
@@ -210,7 +227,16 @@
             .profile-socials {
                 width: 100%;
                 margin-top: 0;
-                margin-bottom: 1.1rem;
+                margin-bottom: 0;
+            }
+            .profile-contact-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+            .profile-institute-logo {
+                max-width: 220px;
+                width: 70%;
             }
         }
         .narrow-container {
@@ -369,14 +395,19 @@
             </div>
             <div class="profile-details-row">
                 <div class="profile-description">
-                    <div class="profile-socials">
-                        <b>Email</b>: combine simone.luchini and @icm-institute.org<br>
-                        <b>Scholar</b>: <a href="https://scholar.google.it/citations?user=EjaB5A0AAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Simone A. Luchini</a><br>
-                        <b>ORCID</b>: <a href="https://orcid.org/0000-0001-8027-8528" target="_blank" rel="noopener">0000-0001-8027-8528</a><br>
-                        <b>OSF</b>: <a href="https://osf.io/pczu2/" target="_blank" rel="noopener">Simone A Luchini</a><br>
-                        <b>LinkedIn</b>: <a href="https://www.linkedin.com/in/simone-luchini-56937516b/" target="_blank" rel="noopener">Simone Luchini</a><br>
-                        <b>Twitter/X</b>: <a href="https://x.com/Simone_Luchini" target="_blank" rel="noopener">@Simone_Luchini</a><br>
-                        <b>Bluesky</b>: <a href="https://bsky.app/profile/simoneluchini.bsky.social" target="_blank" rel="noopener">@simoneluchini.bsky.social</a><br>
+                    <div class="profile-contact-row">
+                        <div class="profile-socials">
+                            <b>Email</b>: combine simone.luchini and @icm-institute.org<br>
+                            <b>Scholar</b>: <a href="https://scholar.google.it/citations?user=EjaB5A0AAAAJ&hl=en&oi=ao" target="_blank" rel="noopener">Simone A. Luchini</a><br>
+                            <b>ORCID</b>: <a href="https://orcid.org/0000-0001-8027-8528" target="_blank" rel="noopener">0000-0001-8027-8528</a><br>
+                            <b>OSF</b>: <a href="https://osf.io/pczu2/" target="_blank" rel="noopener">Simone A Luchini</a><br>
+                            <b>LinkedIn</b>: <a href="https://www.linkedin.com/in/simone-luchini-56937516b/" target="_blank" rel="noopener">Simone Luchini</a><br>
+                            <b>Twitter/X</b>: <a href="https://x.com/Simone_Luchini" target="_blank" rel="noopener">@Simone_Luchini</a><br>
+                            <b>Bluesky</b>: <a href="https://bsky.app/profile/simoneluchini.bsky.social" target="_blank" rel="noopener">@simoneluchini.bsky.social</a><br>
+                        </div>
+                        <a href="https://parisbraininstitute.org/" target="_blank" rel="noopener">
+                            <img src="icmlogo.png" alt="Paris Brain Institute" class="profile-institute-logo" />
+                        </a>
                     </div>
                     Hi, I am Simone! I study creativity in humans and artificial systems. My work intersects cognitive psychology, neuroscience, and artificial intelligence. I am currently a postdoctoral researcher at the <a href="https://parisbraininstitute.org/" target="_blank" rel="noopener">Paris Brain Institute</a>, working with Dr. Emmanuelle Volle and Dr. Alizée Lopez-Persem. I conducted my PhD at <a href="https://www.psu.edu/" target="_blank" rel="noopener">Penn State University</a>, working with <a href="https://beatylab.la.psu.edu/" target="_blank" rel="noopener">Dr. Roger Beaty</a>. I have also been a visiting student at the labs of <a href="https://sites.google.com/site/emmavolle/home" target="_blank" rel="noopener">Dr. Emmanuelle Volle</a> at the <a href="https://parisbraininstitute.org/" target="_blank" rel="noopener">Paris Brain Institute</a>, and <a href="https://bchen.net/" target="_blank" rel="noopener">Dr. Bodong Chen</a> at the <a href="https://www.upenn.edu/" target="_blank" rel="noopener">University of Pennsylvania</a>.
                     <div style="height: 1.2rem;"></div>
@@ -898,11 +929,8 @@
                     </div>
                 </div>
             </section>
-            <div style="width: 100%; display: flex; flex-direction: column; align-items: center; margin-top: 3rem; padding-bottom: 0;">
-                <div class="hero-underline" style="width: 60vw; max-width: 700px; height: 5px; background: #e05a3c; border-radius: 2px; margin: 0 auto 2.2rem auto; display: block;"></div>
-                <div style="display: flex; justify-content: center; margin-top: 1.5rem;">
-                    <img src="icmlogo.png" alt="ICM Logo" style="width: 100%; max-width: 360px; height: auto; margin-bottom: 2rem;" />
-                </div>
+            <div style="width: 100%; display: flex; flex-direction: column; align-items: center; margin-top: 3rem; padding-bottom: 2rem;">
+                <div class="hero-underline" style="width: 60vw; max-width: 700px; height: 5px; background: #e05a3c; border-radius: 2px; margin: 0 auto; display: block;"></div>
             </div>
         </div>
     </div>
